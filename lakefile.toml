@@ -1,0 +1,34 @@
+name = "sofa_statement"
+defaultTargets = ["SofaStatement", "SofaProof"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+# The official right-angle statement, pinned to an exact commit.
+# It brings Mathlib (tag v4.33.1) as a transitive dependency, so the bridge
+# lemmas are checked against the very definitions DeepMind publishes.
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "07633450d6b53c2899c797c7a0c20e2d5666beee"
+
+# Baek's theorem (optimality of Gerver's sofa) formalized by R. Cao, Apache-2.0.
+# Reused for the right-angle case and its infrastructure; see THIRD_PARTY.md.
+[[require]]
+name = "sofa-formal"
+git = "https://github.com/RuifengCao/sofa-formal"
+rev = "6abd1d31986fce7dfa7966a142b5ced5a3f5153f"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "SofaStatement"
+
+# The proofs. Everything new goes here; SofaStatement is frozen.
+[[lean_lib]]
+name = "SofaProof"

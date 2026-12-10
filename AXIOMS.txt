@@ -1,0 +1,429 @@
+PUBLIC TARGETS AND PROOFS
+The assembly theorems take explicit hypotheses.
+An axiom check on a proposition checks its definition, not its truth.
+
+AngledSofa.MainTheoremStatement: Classical.choice, Quot.sound, propext
+AngledSofa.MonotonicityStatement: Classical.choice, Quot.sound, propext
+AngledSofa.HardestCornerStatement: Classical.choice, Quot.sound, propext
+AngledSofa.FullStatement: Classical.choice, Quot.sound, propext
+AngledSofa.mainTheorem: Classical.choice, Quot.sound, propext
+AngledSofa.fullStatement_of_components: Classical.choice, Quot.sound, propext
+AngledSofa.hardestCorner: Classical.choice, Quot.sound, propext
+AngledSofa.Bridge.pathOfArm_eq_gerverFormula: Classical.choice, Quot.sound, propext
+AngledSofa.Bridge.fivePhaseSofa_eq_gerverFormula: Classical.choice, Quot.sound, propext
+AngledSofa.Bridge.G_eq_gerverFormula: Classical.choice, Quot.sound, propext
+AngledSofa.IsMovingSofa.isCompact: Classical.choice, Quot.sound, propext
+AngledSofa.paperConstant_eq_sofaConstant: Classical.choice, Quot.sound, propext
+
+Only comparisons with the pinned Gerver constants may inherit sorryAx.
+The external theorem is MovingSofa.GerversSofa.ABφθSpec.existsUnique.
+
+== Assembly.lean: 2 declarations ==
+-- 2 use only standard axioms or none
+   AngledSofa.mainTheorem
+   AngledSofa.fullStatement_of_components
+
+== Bridge.lean: 11 declarations ==
+-- 11 use only standard axioms or none
+   AngledSofa.Bridge.orientedPlane_eq
+   AngledSofa.Bridge.topologicalSpace_eq
+   AngledSofa.Bridge.firstArm_pi_div_two
+   AngledSofa.Bridge.secondArm_pi_div_two
+   AngledSofa.Bridge.hallway_pi_div_two
+   AngledSofa.Bridge.isMovingSofa_pi_div_two_iff
+   AngledSofa.Bridge.sofaConstant_pi_div_two
+   AngledSofa.Bridge.rotateTranslate_eq
+   AngledSofa.Bridge.sofaOfRotateTranslatePath_pi_div_two
+   AngledSofa.Bridge.sofaOfRotateTranslatePath_congr
+   AngledSofa.Bridge.cornerRhombus_pi_div_two
+
+== BridgeGerver.lean: 11 declarations ==
+-- 2 use only standard axioms or none
+   AngledSofa.Bridge.gerver_equations_eq
+   AngledSofa.Bridge.G_pi_div_two
+-- 9 inherit sorryAx from the pinned external constants
+   AngledSofa.Bridge.pinned_path_eq
+   AngledSofa.Bridge.eq_gerversSofa_constants
+   AngledSofa.Bridge.fivePhaseSpec_unique_pi_div_two
+   AngledSofa.Bridge.pathOfArm_eq_gerversSofa_p
+   AngledSofa.Bridge.fivePhaseSofa_pi_div_two_eq_gerversSofa
+   AngledSofa.Bridge.G_pi_div_two_eq_gerversSofa
+   AngledSofa.Bridge.volume_G_pi_div_two
+   AngledSofa.Bridge.sofaConstant_eq_volume_G_pi_div_two_iff
+   AngledSofa.Bridge.isMovingSofa_G_pi_div_two_iff
+
+== BridgeObtuse.lean: 6 declarations ==
+-- 4 use only standard axioms or none
+   AngledSofa.Bridge.abφθSpec_of_obtuseFivePhaseSpec
+   AngledSofa.Bridge.obtuseFivePhaseSpec_fivePhaseConstants_pi_div_two
+   AngledSofa.Bridge.obtuseFivePhaseSofa_fivePhaseConstants_pi_div_two
+   AngledSofa.Bridge.Gobtuse_pi_div_two
+-- 2 inherit sorryAx from the pinned external constants
+   AngledSofa.Bridge.eq_gerversSofa_constants_of_obtuseFivePhaseSpec
+   AngledSofa.Bridge.obtuseFivePhaseSofa_pi_div_two_eq_gerversSofa
+
+== Challenge.lean: 45 declarations ==
+-- 45 use only standard axioms or none
+   AngledSofa.orientedPlane
+   AngledSofa.finrankPlane
+   AngledSofa.firstArm
+   AngledSofa.secondArm
+   AngledSofa.hallway
+   AngledSofa.instTopologicalSpaceE2
+   AngledSofa.IsMovingSofa
+   AngledSofa.sofaConstant
+   AngledSofa.rotateTranslate
+   AngledSofa.sofaOfRotateTranslatePath
+   AngledSofa.outerCorner
+   AngledSofa.innerCorner
+   AngledSofa.pathOfArm
+   AngledSofa.sofaOfArm
+   AngledSofa.onePhaseArm
+   AngledSofa.onePhaseSofa
+   AngledSofa.A₁
+   AngledSofa.PhiStarSpec
+   AngledSofa.φStar
+   AngledSofa.linODE
+   AngledSofa.fI
+   AngledSofa.gI
+   AngledSofa.fMid
+   AngledSofa.fIV
+   AngledSofa.fivePhaseArm
+   AngledSofa.tailB
+   AngledSofa.gerverTypeMatch
+   AngledSofa.GerverTypeRoot
+   AngledSofa.FivePhaseSpec
+   AngledSofa.FivePhaseSpec.root
+   AngledSofa.fivePhaseSofa
+   AngledSofa.acuteTriple
+   AngledSofa.fivePhaseConstants
+   AngledSofa.G
+   AngledSofa.AcuteParameters
+   AngledSofa.phiStarSpec_φStar
+   AngledSofa.φStar_pos
+   AngledSofa.φStar_lt_pi_div_two
+   AngledSofa.PhiStarSpec.eq_φStar
+   AngledSofa.fivePhaseSpec_fivePhaseConstants
+   AngledSofa.FivePhaseSpec.eq_fivePhaseConstants
+   AngledSofa.AcuteBounds
+   AngledSofa.G_optimal
+   AngledSofa.sofaConstant_eq_volume_G
+   AngledSofa.isMovingSofa_G
+
+== ChallengeObtuse.lean: 63 declarations ==
+-- 63 use only standard axioms or none
+   AngledSofa.Teardrop.sigmaHat
+   AngledSofa.Teardrop.ν
+   AngledSofa.Teardrop.χ
+   AngledSofa.Teardrop.X
+   AngledSofa.Teardrop.m
+   AngledSofa.Teardrop.ρA
+   AngledSofa.Teardrop.ρC
+   AngledSofa.Teardrop.A
+   AngledSofa.Teardrop.C
+   AngledSofa.Teardrop.q
+   AngledSofa.teardrop
+   AngledSofa.Tarea
+   AngledSofa.kappa3Sq
+   AngledSofa.K₀
+   AngledSofa.C₀
+   AngledSofa.S₁
+   AngledSofa.C₂
+   AngledSofa.armMiddle
+   AngledSofa.lam3
+   AngledSofa.threePhaseArm
+   AngledSofa.ThreePhaseSpec
+   AngledSofa.threePhaseRange
+   AngledSofa.threePhaseAngle
+   AngledSofa.threePhaseSofa
+   AngledSofa.threePhaseArea
+   AngledSofa.Theta2Spec
+   AngledSofa.θ₂
+   AngledSofa.gII
+   AngledSofa.obtuseTypeArm
+   AngledSofa.obtuseTypeMatch
+   AngledSofa.ObtuseTypeRoot
+   AngledSofa.ObtuseTypeSpec
+   AngledSofa.ObtuseTypeSpec.root
+   AngledSofa.obtuseFivePhaseArm
+   AngledSofa.ObtuseFivePhaseSpec
+   AngledSofa.obtuseFivePhaseSofa
+   AngledSofa.obtuseTriple
+   AngledSofa.ObtuseFivePhaseSpec.root
+   AngledSofa.obtuseFivePhaseConstants
+   AngledSofa.IsGerverBranch
+   AngledSofa.Theta1Spec
+   AngledSofa.θ₁
+   AngledSofa.Gobtuse
+   AngledSofa.ThetaCSpec
+   AngledSofa.θc
+   AngledSofa.ObtuseParameters
+   AngledSofa.theta1Spec_θ₁
+   AngledSofa.theta2Spec_θ₂
+   AngledSofa.thetaCSpec_θc
+   AngledSofa.pi_div_two_lt_θ₂
+   AngledSofa.θ₂_lt_θc
+   AngledSofa.pi_div_two_lt_θc
+   AngledSofa.θc_lt_pi
+   AngledSofa.IsGerverBranch.eqOn
+   AngledSofa.mem_threePhaseRange_of_mem_Icc
+   AngledSofa.threePhaseSpec_threePhaseAngle
+   AngledSofa.ThreePhaseSpec.eq_threePhaseAngle
+   AngledSofa.Gobtuse_of_lt
+   AngledSofa.Gobtuse_of_le
+   AngledSofa.placedTeardrop
+   AngledSofa.ObtuseBounds
+   AngledSofa.Gobtuse_optimal
+   AngledSofa.volume_Gobtuse_θc
+
+== ChallengeUniqueness.lean: 2 declarations ==
+-- 2 use only standard axioms or none
+   AngledSofa.EqualityCases
+   AngledSofa.optimal_at_θc
+
+== GerverAlgebra.lean: 8 declarations ==
+-- 8 use only standard axioms or none
+   AngledSofa.Bridge.integral_quad_trig
+   AngledSofa.Bridge.integral_affine
+   AngledSofa.Bridge.tan_pi_div_two_div_two
+   AngledSofa.Bridge.fI_pi_div_two
+   AngledSofa.Bridge.gI_pi_div_two
+   AngledSofa.Bridge.fMid_pi_div_two
+   AngledSofa.Bridge.fIV_pi_div_two
+   AngledSofa.Bridge.abφθSpec_of_fivePhaseSpec
+
+== GerverCalculus.lean: 5 declarations ==
+-- 5 use only standard axioms or none
+   AngledSofa.Bridge.integral_off_cuts
+   AngledSofa.Bridge.radius_integrable
+   AngledSofa.Bridge.integral_congr_open
+   AngledSofa.Bridge.fIV_as_radius
+   AngledSofa.Bridge.reflected_arm_deriv
+
+== GerverContact.lean: 6 declarations ==
+-- 6 use only standard axioms or none
+   AngledSofa.Bridge.contactX
+   AngledSofa.Bridge.contactY
+   AngledSofa.Bridge.radius_tail
+   AngledSofa.Bridge.contact_tail
+   AngledSofa.Bridge.gerver_contact
+   AngledSofa.Bridge.corner_reflection
+
+== GerverFormula.lean: 8 declarations ==
+-- 8 use only standard axioms or none
+   AngledSofa.GerverFormula.ABφθSpec
+   AngledSofa.GerverFormula.tupleSpec
+   AngledSofa.GerverFormula.constants
+   AngledSofa.GerverFormula.r
+   AngledSofa.GerverFormula.y
+   AngledSofa.GerverFormula.x
+   AngledSofa.GerverFormula.p
+   AngledSofa.GerverFormula.sofa
+
+== GerverPath.lean: 5 declarations ==
+-- 5 use only standard axioms or none
+   AngledSofa.Bridge.gerver_path_coordinates
+   AngledSofa.Bridge.gerver_axis
+   AngledSofa.Bridge.pathOfArm_eq_gerverFormula
+   AngledSofa.Bridge.fivePhaseSofa_eq_gerverFormula
+   AngledSofa.Bridge.G_eq_gerverFormula
+
+== GerverWidth.lean: 3 declarations ==
+-- 3 use only standard axioms or none
+   AngledSofa.Bridge.cosine_moment
+   AngledSofa.Bridge.radius_moment
+   AngledSofa.Bridge.gerver_width
+
+== MainTheorem.lean: 9 declarations ==
+-- 9 use only standard axioms or none
+   AngledSofa.IsPaperSofa
+   AngledSofa.paperConstant
+   AngledSofa.GerverParameters
+   AngledSofa.MainTheoremStatement
+   AngledSofa.MonotonicityStatement
+   AngledSofa.M₀
+   AngledSofa.HardestCornerStatement
+   AngledSofa.FullStatement
+   AngledSofa.hardestCorner
+
+== Normalization.lean: 7 declarations ==
+-- 7 use only standard axioms or none
+   AngledSofa.IsMovingSofa.continuous_point
+   AngledSofa.IsMovingSofa.passes_corner
+   AngledSofa.IsMovingSofa.isCompact
+   AngledSofa.IsMovingSofa.toPaper
+   AngledSofa.volume_translate
+   AngledSofa.paperConstant_eq_sofaConstant
+   AngledSofa.congruent_translate_iff
+
+== Tests.lean: 99 declarations ==
+-- 99 use only standard axioms or none
+   AngledSofa.mem_firstArm
+   AngledSofa.mem_secondArm
+   AngledSofa.mem_hallway
+   AngledSofa.mk_mem_firstArm
+   AngledSofa.mk_mem_secondArm
+   AngledSofa.mk_mem_hallway
+   AngledSofa.notMem_hallway_of_wedge
+   AngledSofa.left_mem_firstArm
+   AngledSofa.ray_mem_secondArm
+   AngledSofa.sin_eq_half
+   AngledSofa.cos_eq_half
+   AngledSofa.tan_half_eq
+   AngledSofa.tan_half_mul_sin_add_cos
+   AngledSofa.outer_corner_mem
+   AngledSofa.isClosed_firstArm
+   AngledSofa.isClosed_secondArm
+   AngledSofa.isClosed_hallway
+   AngledSofa.convex_firstArm
+   AngledSofa.convex_secondArm
+   AngledSofa.areaForm_apply
+   AngledSofa.rightAngleRotation_apply
+   AngledSofa.rotation_apply_coord
+   AngledSofa.rotateTranslate_apply
+   AngledSofa.rotateTranslate_symm_apply
+   AngledSofa.rotateTranslate_zero_zero
+   AngledSofa.mem_image_iff
+   AngledSofa.continuous_E2
+   AngledSofa.IsMovingSofa.volume_le_sofaConstant
+   AngledSofa.cornerRhombus
+   AngledSofa.zero_mem_cornerRhombus
+   AngledSofa.isMovingSofa_cornerRhombus
+   AngledSofa.unitSquare
+   AngledSofa.mem_unitSquare
+   AngledSofa.shear
+   AngledSofa.shear_apply
+   AngledSofa.det_shear
+   AngledSofa.shear_image_unitSquare
+   AngledSofa.volume_cornerRhombus
+   AngledSofa.one_div_sin_le_sofaConstant
+   AngledSofa.one_le_sofaConstant
+   AngledSofa.needle
+   AngledSofa.needle_eq_image
+   AngledSofa.continuous_needle_param
+   AngledSofa.isMovingSofa_needle
+   AngledSofa.isClosed_sofaOfRotateTranslatePath
+   AngledSofa.sofaOfRotateTranslatePath_subset_firstArm
+   AngledSofa.isMovingSofa_sofaOfRotateTranslatePath
+   AngledSofa.linODE_self
+   AngledSofa.hasDerivAt_linODE
+   AngledSofa.fI_zero
+   AngledSofa.gI_zero
+   AngledSofa.hasDerivAt_fI
+   AngledSofa.hasDerivAt_gI
+   AngledSofa.hasDerivAt_fI_ode
+   AngledSofa.hasDerivAt_gI_ode
+   AngledSofa.fMid_self
+   AngledSofa.hasDerivAt_fMid
+   AngledSofa.continuous_fMid
+   AngledSofa.fIV_self
+   AngledSofa.hasDerivAt_fIV
+   AngledSofa.arm_ode_mid
+   AngledSofa.arm_ode_IV
+   AngledSofa.fMid_eq_closedForm
+   AngledSofa.onePhaseArm_zero
+   AngledSofa.fMid_zero_eq_onePhaseArm
+   AngledSofa.hasDerivAt_onePhaseArm
+   AngledSofa.fivePhaseArm_of_le
+   AngledSofa.fivePhaseArm_of_mid
+   AngledSofa.fivePhaseArm_of_IV
+   AngledSofa.fivePhaseArm_of_gt
+   AngledSofa.fivePhaseArm_zero
+   AngledSofa.FivePhaseSpec.arm_values
+   AngledSofa.FivePhaseSpec.continuous_arm
+   AngledSofa.outerCorner_zero
+   AngledSofa.innerCorner_zero
+   AngledSofa.pathOfArm_zero
+   AngledSofa.rotateTranslate_pathOfArm_outerCorner
+   AngledSofa.rotateTranslate_pathOfArm_zero
+   AngledSofa.rotateTranslate_pathOfArm_symm_apply
+   AngledSofa.mem_hallway_at_iff
+   AngledSofa.mem_secondArm_at_iff
+   AngledSofa.mem_sofaOfArm_iff
+   AngledSofa.outerCorner_self_apply_one
+   AngledSofa.hasDerivAt_outerCorner_fst
+   AngledSofa.hasDerivAt_outerCorner_snd
+   AngledSofa.outerCorner_velocity_dot_uα
+   AngledSofa.outerCorner_velocity_dot_uβ
+   AngledSofa.rotateTranslate_pathOfArm_symm_tailB
+   AngledSofa.tailB_on_inner_wall
+   AngledSofa.sofaOfArm_subset_firstArm
+   AngledSofa.isClosed_sofaOfArm
+   AngledSofa.isMovingSofa_sofaOfArm
+   AngledSofa.A₁_eq
+   AngledSofa.one_div_sin_le_A₁
+   AngledSofa.phiStarSpec_iff_exp
+   AngledSofa.G_of_le
+   AngledSofa.G_of_lt
+   AngledSofa.isClosed_G
+   AngledSofa.G_subset_firstArm
+
+== TestsObtuse.lean: 67 declarations ==
+-- 67 use only standard axioms or none
+   AngledSofa.hallway_subset_left
+   AngledSofa.outerNeedle
+   AngledSofa.outerNeedle_eq_image
+   AngledSofa.continuous_outerNeedle_param
+   AngledSofa.rotateAboutOuterCorner
+   AngledSofa.rotateAboutOuterCorner_apply
+   AngledSofa.isMovingSofa_outerNeedle
+   AngledSofa.Teardrop.A_zero
+   AngledSofa.Teardrop.C_end
+   AngledSofa.Teardrop.q_zero
+   AngledSofa.Teardrop.two_sub_cos_pos
+   AngledSofa.Teardrop.two_add_cos_pos
+   AngledSofa.Teardrop.sigmaHat_mul_χ
+   AngledSofa.Teardrop.χ_mul_two_sub_cos
+   AngledSofa.Teardrop.hasDerivAt_ρA
+   AngledSofa.Teardrop.hasDerivAt_ρC
+   AngledSofa.Teardrop.ρA_end
+   AngledSofa.Teardrop.m_pi_div_two
+   AngledSofa.Teardrop.ρA_pi_div_two
+   AngledSofa.Teardrop.ρC_pi_div_two
+   AngledSofa.Teardrop.A_pi_div_two
+   AngledSofa.Teardrop.C_pi_div_two
+   AngledSofa.Teardrop.q_pi_div_two
+   AngledSofa.Tarea_pi_div_two
+   AngledSofa.convex_teardrop
+   AngledSofa.continuous_C₀
+   AngledSofa.C₀_zero
+   AngledSofa.C₀_neg
+   AngledSofa.hasDerivAt_S₁
+   AngledSofa.continuous_S₁
+   AngledSofa.hasDerivAt_C₂
+   AngledSofa.S₁_zero
+   AngledSofa.C₂_zero
+   AngledSofa.S₁_neg
+   AngledSofa.C₂_neg
+   AngledSofa.sqrt_mul_S₁_of_nonneg
+   AngledSofa.sqrt_mul_S₁_of_neg
+   AngledSofa.hasDerivAt_C₀
+   AngledSofa.C₀_eq
+   AngledSofa.kappa3Sq_mul_sin_sq
+   AngledSofa.two_sin_sq_mul_K₀
+   AngledSofa.armMiddle_add_neg
+   AngledSofa.hasDerivAt_armMiddle
+   AngledSofa.armMiddle_of_junction
+   AngledSofa.continuous_C₂
+   AngledSofa.continuous_armMiddle
+   AngledSofa.neg_one_le_kappa3Sq
+   AngledSofa.C₀_pos
+   AngledSofa.gII_self
+   AngledSofa.hasDerivAt_gII
+   AngledSofa.continuous_gII
+   AngledSofa.arm_ode_gII
+   AngledSofa.fI_lam3
+   AngledSofa.threePhaseArm_zero
+   AngledSofa.threePhaseArm_self
+   AngledSofa.obtuseTypeArm_eq_threePhaseArm
+   AngledSofa.tailB_eq_innerCorner
+   AngledSofa.ThreePhaseSpec.continuous_arm
+   AngledSofa.ObtuseTypeSpec.continuous_arm
+   AngledSofa.ThreePhaseSpec.obtuseTypeSpec_equations
+   AngledSofa.ObtuseFivePhaseSpec.of_fivePhaseSpec
+   AngledSofa.obtuseFivePhaseSpec_iff_of_lt
+   AngledSofa.obtuseFivePhaseSpec_iff_of_le
+   AngledSofa.obtuseFivePhaseArm_of_lt
+   AngledSofa.obtuseFivePhaseArm_of_le
+   AngledSofa.obtuseFivePhaseSofa_of_lt
+   AngledSofa.obtuseFivePhaseSofa_eq_threePhaseSofa

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the paper."
+title: "The Moving Sofa Problem in Angled Hallways: Lean 4 formalization"
+authors:
+  - family-names: Anunrojwong
+    given-names: Jerry
+repository-code: "https://github.com/jerryanunroj/sofa-lean"
+license: Apache-2.0
+version: 1.0.0
+preferred-citation:
+  type: article
+  title: "The Moving Sofa Problem in Angled Hallways"
+  authors:
+    - family-names: Anunrojwong
+      given-names: Jerry
+  year: 2026
+  # arXiv identifier to be added when the paper appears.
