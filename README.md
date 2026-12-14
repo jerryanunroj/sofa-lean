@@ -2,7 +2,8 @@
 
 This repository is a Lean 4 formalization, with Mathlib, of the main theorem of
 
-> Jerry Anunrojwong, *The Moving Sofa Problem in Angled Hallways*, arXiv link to follow.
+> Jerry Anunrojwong, *The Moving Sofa Problem in Angled Hallways*,
+> [arXiv:2612.17938](https://arxiv.org/abs/2612.17938) (2026).
 
 The paper asks how large a planar shape can turn a corner in a hallway of unit width when the
 hallway turns by an angle $0<\theta<\pi$. For every such angle it determines the maximum area
@@ -125,7 +126,21 @@ checks every proof.
 
 ## Citation
 
-See `CITATION.cff`. The arXiv identifier will be added when the paper appears.
+Please cite the paper ([arXiv:2612.17938](https://arxiv.org/abs/2612.17938)); `CITATION.cff` has
+the same information.
+
+```bibtex
+@misc{anunrojwong2026angled,
+  author        = {Anunrojwong, Jerry},
+  title         = {The Moving Sofa Problem in Angled Hallways},
+  year          = {2026},
+  eprint        = {2612.17938},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.MG},
+  doi           = {10.48550/arXiv.2612.17938},
+  url           = {https://arxiv.org/abs/2612.17938}
+}
+```
 
 ## License
 

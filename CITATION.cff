@@ -14,4 +14,9 @@ preferred-citation:
     - family-names: Anunrojwong
       given-names: Jerry
   year: 2026
-  # arXiv identifier to be added when the paper appears.
+  doi: "10.48550/arXiv.2612.17938"
+  url: "https://arxiv.org/abs/2612.17938"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.17938"
+      description: "arXiv identifier"
